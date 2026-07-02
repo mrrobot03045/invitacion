@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Invitación especial para celebrar mis 70 años.">
+    <title>¡Mis 70 Años! | Invitación Especial</title>
+
+    <!-- Google Fonts: Playfair Display (Elegante/Títulos) & Montserrat (Moderno/Textos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome (Iconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Animate.css (Animaciones fluidas base) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS (Vía CDN para desarrollo ágil sin Node.js) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Configuración personalizada de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Paleta Premium
+                        gold: {
+                            light: '#F9E596',
+                            DEFAULT: '#D4AF37', // Dorado clásico
+                            dark: '#AA882E',
+                        },
+                        cream: {
+                            DEFAULT: '#FDFBF7', // Fondo suave principal
+                            dark: '#F3EFE6',
+                        },
+                        dark: '#1A1A1A' // Para textos contrastantes elegantes
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.15)',
+                        'premium': '0 20px 40px -15px rgba(212, 175, 55, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-cream font-sans text-dark antialiased overflow-hidden">
+    <!-- El overflow-hidden inicial previene el scroll antes de abrir la invitación -->
+
+    <main id="app-container" class="relative w-full min-h-screen">
+
+        <!-- ========================================= -->
+        <!-- SECCIÓN 1: PANTALLA DE BIENVENIDA -->
+        <!-- ========================================= -->
+        <section id="welcome-screen"
+            class="fixed inset-0 z-50 flex items-center justify-center bg-cream transition-all duration-1000 ease-in-out">
+
+            <!-- Luces difuminadas de fondo (Textura premium) -->
+            <div class="absolute inset-0 overflow-hidden pointer-events-none">
+                <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-gold/15 rounded-full blur-[100px]"></div>
+                <div class="absolute bottom-[-10%] right-[-10%] w-96 h-96 bg-gold/20 rounded-full blur-[100px]"></div>
+            </div>
+
+            <!-- Botón / Tarjeta Flotante -->
+            <button id="open-invitation-btn" class="relative group cursor-pointer float-animation focus:outline-none">
+                <!-- Glow detrás de la tarjeta -->
+                <div
+                    class="absolute inset-0 bg-gold rounded-2xl blur-md opacity-30 group-hover:opacity-60 transition-opacity duration-500">
+                </div>
+
+                <!-- Tarjeta Principal (Glassmorphism) -->
+                <!-- Tarjeta Principal (Glassmorphism) -->
+                <div
+                    class="relative flex flex-col items-center justify-center w-72 sm:w-80 h-48 sm:h-56 bg-white/40 backdrop-blur-md border border-white/50 shadow-glass rounded-2xl group-hover:scale-105 transition-transform duration-500 px-6 text-center">
+
+                    <h1 class="text-gold-dark font-serif text-3xl sm:text-4xl mb-1">Mis 70 Años</h1>
+
+                    <!-- NUEVO: Nombre de la cumpleañera -->
+                    <h2 class="text-dark font-sans font-light text-lg sm:text-xl mb-4 italic">
+                        Mary Luz
+                    </h2>
+
+                    <div class="w-16 border-t border-gold/50 mb-4"></div>
+
+                    <span
+                        class="text-dark font-sans tracking-[0.2em] text-xs sm:text-sm uppercase group-hover:text-gold-dark transition-colors">
+                        Abrir Invitación
+                    </span>
+
+                </div>
+            </button>
+        </section>
+
+        <!-- Aquí irán las siguientes secciones que construiremos... -->
+
+        <!-- ========================================= -->
+        <!-- SECCIÓN 2: REPRODUCTOR DE MÚSICA -->
+        <!-- ========================================= -->
+        <section id="music-player" class="w-full py-12 px-6 flex flex-col items-center">
+
+            <div
+                class="w-full max-w-md bg-white/30 backdrop-blur-lg rounded-3xl p-6 shadow-premium border border-white/40">
+
+                <div class="relative w-full mb-8 group overflow-hidden rounded-3xl shadow-2xl border border-white/20">
+                    <img src="https://resizing.flixster.com/hMvBsJ8Noi9_FkoYfkvsrRYKtrg=/fit-in/352x330/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002292T7.jpg"
+                        alt="Cumpleañera"
+                        class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-105">
+
+                    <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/70 to-transparent">
+                        <h3 class="text-white font-serif text-2xl font-bold">Mary Luz</h3>
+                        <p class="text-gold text-sm uppercase tracking-widest mt-1">Mis 70 Años</p>
+                    </div>
+                </div>
+
+                <div class="w-full h-2 bg-dark/10 rounded-full mb-6 cursor-pointer">
+                    <div id="progress-bar" class="h-full bg-gold rounded-full w-0 transition-all duration-300"></div>
+                </div>
+
+                <div class="flex justify-between items-center text-dark/60">
+                    <button><i class="fa-solid fa-shuffle"></i></button>
+                    <button><i class="fa-solid fa-backward-step"></i></button>
+                    <button id="play-pause-btn"
+                        class="w-12 h-12 bg-gold rounded-full text-white shadow-lg flex items-center justify-center hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-pause"></i>
+                    </button>
+                    <button><i class="fa-solid fa-forward-step"></i></button>
+                    <button><i class="fa-solid fa-repeat"></i></button>
+                </div>
+            </div>
+
+            <!-- Botón de navegación modificado -->
+            <div class="mt-10 animate-bounce">
+                <!-- Cambia el botón por esto -->
+                <button id="btn-avanzar"
+                    class="flex items-center gap-2 text-gold font-serif text-lg hover:text-gold-dark transition-colors">
+                    Conocer más <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========================================= -->
+        <!-- SECCIÓN 3: MI HISTORIA / MIS 70 AÑOS -->
+        <!-- ========================================= -->
+        <section id="historia"
+            class="relative w-full py-20 px-6 flex flex-col items-center justify-center min-h-[80vh] bg-cream-dark border-t border-gold/20">
+
+            <!-- Contenedor de contenido -->
+            <div class="max-w-2xl text-center z-10 animate__animated animate__fadeInUp">
+                <h2 class="text-4xl md:text-6xl font-serif text-gold-dark mb-8">Mis 70 Años</h2>
+
+                <p class="text-lg md:text-xl font-light text-dark/80 leading-relaxed italic mb-10">
+                    "Siete décadas de aprendizajes, risas y momentos inolvidables. La vida ha sido un viaje maravilloso
+                    y hoy, más que nunca, quiero celebrar este regalo junto a las personas que han dado sentido a mi
+                    historia."
+                </p>
+
+                <!-- Botón de scroll -->
+                <div class="flex justify-center">
+                    <a href="#cuenta-regresiva"
+                        class="w-12 h-12 rounded-full border border-gold flex items-center justify-center animate-bounce hover:bg-gold hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Textura de fondo sutil (Patrón de puntos/líneas) -->
+            <div class="absolute inset-0 opacity-[0.03] pointer-events-none"
+                style="background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 30px 30px;">
+            </div>
+        </section>
+
+        <!-- ========================================= -->
+        <!-- SECCIÓN 4: CUENTA REGRESIVA -->
+        <!-- ========================================= -->
+        <!-- ========================================= -->
+        <!-- SECCIÓN 4: CUENTA REGRESIVA -->
+        <!-- ========================================= -->
+        <section id="cuenta-regresiva"
+            class="relative w-full py-20 px-6 flex flex-col items-center justify-center bg-white">
+
+            <div class="z-10 text-center">
+                <p class="text-gold uppercase tracking-[0.3em] text-xs mb-2">La espera termina en</p>
+                <h2 class="text-2xl font-serif text-dark mb-6">Sábado 08 | 08 | 2026</h2>
+
+                <p class="text-gold uppercase tracking-[0.3em] text-sm mb-8 font-bold">Faltan:</p>
+
+                <div id="timer" class="flex gap-4 md:gap-8 justify-center mb-12">
+                    <div class="flex flex-col"><span id="days"
+                            class="text-4xl md:text-5xl font-serif text-gold">00</span><span
+                            class="text-[10px] uppercase text-dark/70">Días</span></div>
+                    <div class="flex flex-col"><span id="hours"
+                            class="text-4xl md:text-5xl font-serif text-gold">00</span><span
+                            class="text-[10px] uppercase text-dark/70">Horas</span></div>
+                    <div class="flex flex-col"><span id="minutes"
+                            class="text-4xl md:text-5xl font-serif text-gold">00</span><span
+                            class="text-[10px] uppercase text-dark/70">Minutos</span></div>
+                    <div class="flex flex-col"><span id="seconds"
+                            class="text-4xl md:text-5xl font-serif text-gold">00</span><span
+                            class="text-[10px] uppercase text-dark/70">Segundos</span></div>
+                </div>
+
+                <!-- Botón circular de navegación -->
+                <div class="flex justify-center">
+                    <button onclick="document.getElementById('lugar').scrollIntoView({ behavior: 'smooth' })"
+                        class="w-12 h-12 rounded-full border border-gold flex items-center justify-center animate-bounce hover:bg-gold hover:text-white transition-all duration-300 text-gold">
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================= -->
+        <!-- SECCIÓN 5: LUGAR Y HORA -->
+        <!-- ========================================= -->
+        <section id="lugar" class="relative w-full py-20 px-6 flex flex-col items-center justify-center bg-cream-dark">
+
+            <div class="z-10 w-full max-w-lg text-center animate__animated animate__fadeIn">
+                <h2 class="text-3xl md:text-4xl font-serif text-dark mb-10">Celebremos juntos en</h2>
+
+                <div
+                    class="bg-white/50 backdrop-blur-md rounded-3xl border border-white/50 shadow-premium mb-8 overflow-hidden">
+                    <div class="w-full h-48 overflow-hidden">
+                        <img src="https://static.wikia.nocookie.net/smallville/images/9/9f/Smallville_sign.jpg/revision/latest/scale-to-width-down/1200?cb=20170313081133"
+                            alt="Salón de eventos" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="p-8">
+                        <i class="fa-solid fa-location-dot text-gold text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">Av. Principal Huando, Huaral</h3>
+                        <p class="text-dark/70 mb-6">Casa de Eventos: “Cielo y Tierra”</p>
+
+                        <div class="flex justify-center gap-6 text-sm uppercase tracking-widest text-gold font-bold">
+                            <p><i class="fa-regular fa-calendar mr-2"></i>08 AGO 2026</p>
+                            <p><i class="fa-regular fa-clock mr-2"></i>07:00 p.m</p>
+                        </div>
+                        <p><br>No Faltes!!</br></p>
+                    </div>
+                </div>
+
+                <a href="https://www.google.com/maps/place/Cielo+%26+Tierra/@-11.4923811,-77.1955843,20z/data=!4m6!3m5!1s0x91068b4605f40fff:0xe23a5bf539ae3e26!8m2!3d-11.4933077!4d-77.1953739!16s%2Fg%2F11vkrpg1vt?hl=es&entry=ttu&g_ep=EgoyMDI2MDYyOC4wIKXMDSoASAFQAw%3D%3D" target="_blank"
+                    class="inline-block bg-dark text-white px-10 py-4 rounded-full font-serif shadow-xl hover:bg-gold hover:text-dark transition-all duration-300">
+                    Ver ubicación en Google Maps
+                </a>
+
+                <div class="mt-10 flex justify-center">
+                    <button onclick="document.getElementById('vestimenta').scrollIntoView({ behavior: 'smooth' })"
+                        class="w-12 h-12 rounded-full border border-gold flex items-center justify-center animate-bounce hover:bg-gold hover:text-white transition-all duration-300 text-gold">
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================= -->
+        <!-- SECCIÓN 6: VESTIMENTA -->
+        <!-- ========================================= -->
+        <section id="vestimenta" class="relative w-full py-20 px-6 flex flex-col items-center justify-center bg-white">
+
+            <div class="z-10 w-full max-w-md text-center">
+                <h2 class="text-3xl font-serif text-dark mb-8">Código de Vestimenta</h2>
+
+                <!-- Imagen única de referencia -->
+                <div class="relative w-full mb-8 overflow-hidden rounded-2xl shadow-xl">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ftOGkT3U_BYzOZhMJ_Xuq41pxghi-Bo_F37iM1fscxUgHGskiYRmE1g&s=10"
+                        alt="Estilo sugerido" class="w-full h-80 object-cover">
+                    <!-- Gradiente sutil debajo para el texto -->
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/60 to-transparent">
+                        <p class="text-white font-serif text-lg">Sport Elegante</p>
+                    </div>
+                </div>
+
+                <p class="text-dark/80 italic mb-10">"Tu presencia es mi mejor regalo, y lucir espectacular hará de esta
+                    noche algo inolvidable."</p>
+
+                <!-- Botón de navegación -->
+                <div class="flex justify-center">
+                    <button onclick="document.getElementById('confirmacion').scrollIntoView({ behavior: 'smooth' })"
+                        class="w-12 h-12 rounded-full border border-gold flex items-center justify-center animate-bounce hover:bg-gold hover:text-white transition-all duration-300 text-gold">
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="confirmacion"
+            class="relative w-full py-20 px-6 flex flex-col items-center justify-center bg-cream">
+            <div class="z-10 text-center max-w-sm">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kristin_Kreuk_by_Gage_Skidmore_3.jpg/250px-Kristin_Kreuk_by_Gage_Skidmore_3.jpg" alt="Cumpleañera"
+                    class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-gold shadow-lg object-cover">
+                <h2 class="text-2xl font-serif text-dark mb-4">¡Te espero para compartir este día tan especial!</h2>
+                <p class="text-dark/70 mb-8 italic">Tu presencia es mi mejor regalo.</p>
+
+                <button id="open-modal-btn"
+                    class="bg-gold text-white px-8 py-4 rounded-full font-serif shadow-lg hover:bg-gold-dark transition-all transform hover:scale-105">
+                    Confirmar asistencia
+                </button>
+            </div>
+        </section>
+
+        <div id="modal"
+            class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/50 backdrop-blur-sm p-4">
+            <div class="bg-white rounded-3xl p-8 w-full max-w-md shadow-2xl relative">
+                <button id="close-modal-btn" class="absolute top-4 right-4 text-dark/50 hover:text-dark"><i
+                        class="fa-solid fa-times"></i></button>
+                <h3 class="text-2xl font-serif text-dark mb-6">Confirmar asistencia</h3>
+
+                <form id="form-confirmacion" class="space-y-4">
+                    <input type="text" id="nombre" placeholder="Nombre completo" required
+                        class="w-full p-3 rounded-xl bg-cream border-none focus:ring-2 focus:ring-gold">
+                    <input type="number" id="cantidad" placeholder="Cantidad de personas" required
+                        class="w-full p-3 rounded-xl bg-cream border-none focus:ring-2 focus:ring-gold">
+                    <textarea id="mensaje" placeholder="Mensaje adicional (opcional)"
+                        class="w-full p-3 rounded-xl bg-cream border-none focus:ring-2 focus:ring-gold h-24"></textarea>
+
+                    <button type="submit"
+                        class="w-full bg-dark text-white py-3 rounded-xl hover:bg-gold transition-colors font-bold uppercase tracking-widest text-sm">
+                        Enviar por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Elemento de Audio Oculto -->
+    <audio id="bg-music" loop>
+        <!-- ¡IMPORTANTE!: Coloca una canción de prueba en tu carpeta audio/ con el nombre cancion.mp3 -->
+        <source src="audio/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Script Personalizado -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
